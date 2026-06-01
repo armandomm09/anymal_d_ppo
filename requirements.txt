@@ -11,6 +11,9 @@ matplotlib>=3.6
 trackio>=0.2          # experiment tracking, drop-in wandb API
 huggingface_hub>=0.23 # checkpoint upload/download to the Hub
 
+# Imitation learning pipeline
+pyyaml>=6.0             # YAML config files for IL training
+
 # Notes:
 #  * Offscreen rendering needs a GL backend. On headless Linux:
 #       pip install PyOpenGL  and  apt-get install libosmesa6

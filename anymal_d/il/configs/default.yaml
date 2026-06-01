@@ -1,0 +1,11 @@
+horizon: 8
+hidden_dim: 256
+time_embed_dim: 64
+epochs: 300
+batch_size: 256
+lr: 3.0e-4
+weight_decay: 1.0e-5
+val_split: 0.1
+log_interval: 10
+checkpoint_interval: 50
+n_flow_steps: 10
